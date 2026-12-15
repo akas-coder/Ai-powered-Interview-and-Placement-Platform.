@@ -1,0 +1,16 @@
+C:\Users\akash\OneDrive\Desktop\Ai placement\backend\src\main\java\com\placement\backend\dto\AuthResponse.java
+C:\Users\akash\OneDrive\Desktop\Ai placement\backend\src\main\java\com\placement\backend\repository\StudentProfileRepository.java
+C:\Users\akash\OneDrive\Desktop\Ai placement\backend\src\main\java\com\placement\backend\dto\LoginRequest.java
+C:\Users\akash\OneDrive\Desktop\Ai placement\backend\src\main\java\com\placement\backend\entity\User.java
+C:\Users\akash\OneDrive\Desktop\Ai placement\backend\src\main\java\com\placement\backend\security\JwtAuthFilter.java
+C:\Users\akash\OneDrive\Desktop\Ai placement\backend\src\main\java\com\placement\backend\dto\RegisterRequest.java
+C:\Users\akash\OneDrive\Desktop\Ai placement\backend\src\main\java\com\placement\backend\security\UserDetailsServiceImpl.java
+C:\Users\akash\OneDrive\Desktop\Ai placement\backend\src\main\java\com\placement\backend\controller\UserController.java
+C:\Users\akash\OneDrive\Desktop\Ai placement\backend\src\main\java\com\placement\backend\entity\Role.java
+C:\Users\akash\OneDrive\Desktop\Ai placement\backend\src\main\java\com\placement\backend\PlacementApplication.java
+C:\Users\akash\OneDrive\Desktop\Ai placement\backend\src\main\java\com\placement\backend\entity\StudentProfile.java
+C:\Users\akash\OneDrive\Desktop\Ai placement\backend\src\main\java\com\placement\backend\security\JwtUtil.java
+C:\Users\akash\OneDrive\Desktop\Ai placement\backend\src\main\java\com\placement\backend\config\SecurityConfig.java
+C:\Users\akash\OneDrive\Desktop\Ai placement\backend\src\main\java\com\placement\backend\repository\UserRepository.java
+C:\Users\akash\OneDrive\Desktop\Ai placement\backend\src\main\java\com\placement\backend\service\AuthService.java
+C:\Users\akash\OneDrive\Desktop\Ai placement\backend\src\main\java\com\placement\backend\controller\AuthController.java
